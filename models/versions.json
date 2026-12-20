@@ -1,0 +1,12 @@
+[
+  {
+    "version_id": "v2026-12-20T07-52c28051",
+    "model_path": "D:\\hemoscan\\models\\hemoscan_mobilenetv2_best.keras",
+    "model_hash": "52c280519c560d036d50faa8471e4a6994d905c0267f0620857e147de090aebd",
+    "created_at": "2026-12-20T07:33:28.909285+00:00",
+    "source": "load",
+    "metrics": {},
+    "is_active": true,
+    "notes": ""
+  }
+]

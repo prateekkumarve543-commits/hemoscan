@@ -1,0 +1,29 @@
+{
+  "accuracy": 0.8727272727272727,
+  "macro_f1": 0.8188235294117647,
+  "precision_per_class": {
+    "Normal": 0.5806451612903226,
+    "ALL": 0.9873417721518988
+  },
+  "recall_per_class": {
+    "Normal": 0.9473684210526315,
+    "ALL": 0.8571428571428571
+  },
+  "f1_per_class": {
+    "Normal": 0.72,
+    "ALL": 0.9176470588235294
+  },
+  "confusion_matrix": [
+    [
+      72,
+      4
+    ],
+    [
+      52,
+      312
+    ]
+  ],
+  "n_total": 440,
+  "n_incorrect": 56,
+  "overfitting_notes": []
+}
